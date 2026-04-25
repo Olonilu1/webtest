@@ -140,12 +140,12 @@ export default function App() {
                 <div className="absolute inset-0 bg-high-accent rounded-sm rotate-2 scale-102 opacity-10 group-hover:rotate-4 transition-transform" />
                 <div className="relative aspect-square dense-card overflow-hidden border border-high-border">
                   <img 
-                    src="/olonilu.jpg" 
+                    src="https://images.unsplash.com/photo-1522529599102-193c0d76b5b6?auto=format&fit=crop&q=80&w=800" 
                     alt="Olonilu" 
                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                     referrerPolicy="no-referrer"
                     onError={(e) => {
-                      (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=800";
+                      (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1531384441138-2736e62e0919?auto=format&fit=crop&q=80&w=800";
                     }}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-high-bg to-transparent opacity-80" />
