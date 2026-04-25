@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* High Density Theme Palette */
+  --color-high-bg: #0F0F0F;
+  --color-high-surface: #1A1A1A;
+  --color-high-accent: #EB5E28;
+  --color-high-text: #FFFCF2;
+  --color-high-muted: #CCC5B9;
+  --color-high-border: #403D39;
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-high-bg text-high-text antialiased font-sans relative;
+  }
+
+  /* High Density Grid Card Utility */
+  .dense-card {
+    @apply bg-high-surface border border-high-border rounded-sm transition-all duration-200 hover:border-high-accent;
+  }
+
+  .status-dot {
+    @apply h-1.5 w-1.5 bg-emerald-500 rounded-full inline-block mr-2;
+  }
+}
